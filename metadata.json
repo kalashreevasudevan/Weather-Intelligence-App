@@ -1,0 +1,6 @@
+{
+  "name": "Strata Weather",
+  "description": "Weather intelligence dashboard with live Open-Meteo forecasts, temperature trend charts, and daily planning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
